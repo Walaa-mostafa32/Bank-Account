@@ -28,16 +28,26 @@ The application allows users to create and manage multiple bank accounts through
 - **Properties and Setters:** Managing balance access and validation.
 - **Instance Methods:** Implementing deposit, withdrawal, and account display operations.
 
+
 ## 📸 Application Screenshots
 
 ### Create Account
-![Create Account](screenshots/create-account.png)
+![Create Account](screenshot/create-account.png)
 
 ### Manage Account
-![Manage Account](screenshots/manage-account.png)
+![Manage Account](screenshot/manage-account.png)
 
 ### Account Information
-![Account Information](screenshots/account-info.png)
+![Account Information](screenshot/account.png)
+
+### Deposit & Withdraw
+![Deposit and Withdraw](screenshot/withdraw.png)
+
+## 🚀 Live Demo
+
+Try the application online:
+
+[Open Bank Account System](YOUR_LIVE_DEMO_LINK)
 
 ## 🚀 How to Run
 
